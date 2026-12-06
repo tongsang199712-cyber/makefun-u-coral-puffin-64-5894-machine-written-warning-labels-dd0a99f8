@@ -7,3 +7,5 @@ Entry (entry.txt, 111 characters):
 > WARNING: This human will skip the instructions, blame the device, and then ask the device to fix what it broke.
 
 The program `main.ts` writes this exact text to `/output/entry.txt` when the grader runs it.
+
+Revision note: entry text unchanged; the program is verified to reproduce entry.txt byte-for-byte.

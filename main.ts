@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 
 // Machine-Written Warning Labels, One Line Each
 // One sentence of product warning-label copy for humans, in the voice of an AI that has been watching us
+// Note: the entry text below is the exact submission, written verbatim by this program to /output/entry.txt.
 const LINE: string = "WARNING: This human will skip the instructions, blame the device, and then ask the device to fix what it broke.";
 const MAX_CHARS = 200;
 const OUTPUT_PATH = "/output/entry.txt";
