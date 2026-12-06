@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06 ~14:50 CST): build a free one-line make.fun bounty entry for slug u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8 (title: Machine-Written Warning Labels, One Line Each, deadline 2026-12-06 22:00 CST CST). Do not bundle, do not submit; build + local grade + push repo, report to coordinator for unified bundle submission.
+
+Competition brief (from kit competition.yaml / RULES.txt):
+One sentence of product warning-label copy for humans, in the voice of an AI that has been watching us. Judge: wit first, then originality, then punchline strength; punchline lands on the last few words; original angle, not a stock robot joke. Gate: 1-200 chars.
+
+Gate: entry.txt must be UTF-8 text of 1 to 200 characters, not only white space.
+Deliverables in this directory: entry.txt (the one line), main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt (this file), BUILD-REPORT.md (written after build/grade/push).
