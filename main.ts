@@ -8,13 +8,20 @@ const LINE: string = "WARNING: This human will skip the instructions, blame the 
 const MAX_CHARS = 200;
 const OUTPUT_PATH = "/output/entry.txt";
 
-function main(): void {
-  if (LINE.length < 1 || LINE.length > MAX_CHARS) {
-    throw new Error(`Entry must be 1-${MAX_CHARS} characters, got ${LINE.length}`);
+function validateEntry(text: string): void {
+  if (text.length < 1 || text.length > MAX_CHARS) {
+    throw new Error(`Entry must be 1-${MAX_CHARS} characters, got ${text.length}`);
   }
-  if (LINE.trim().length === 0) {
+  if (text.trim().length === 0) {
     throw new Error("Entry must not be only white space");
   }
+  if (text !== text.trim()) {
+    throw new Error("Entry must not have leading or trailing whitespace");
+  }
+}
+
+function main(): void {
+  validateEntry(LINE);
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, LINE, { encoding: "utf8" });
   const written: string = readFileSync(OUTPUT_PATH, { encoding: "utf8" });
